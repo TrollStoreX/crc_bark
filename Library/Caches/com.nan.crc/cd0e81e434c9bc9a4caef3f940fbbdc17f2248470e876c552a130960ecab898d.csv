@@ -21,7 +21,7 @@ com.ps.blobmojiefm,Blobmoji Unicode 17.0 (EFM),17.0.0,iphoneos-arm64
 com.ps.blockemall,BlockEmAll,1.0.0,iphoneos-arm
 com.ps.blurrybadges,BlurryBadges (iOS 13+),1.5.4,iphoneos-arm64
 com.ps.boldtextflipswitch,Bold Text Flipswitch,1.0.0,iphoneos-arm
-com.ps.cahighfps,CAHighFPS,1.4.0,iphoneos-arm64
+com.ps.cahighfps,CAHighFPS,1.5.0,iphoneos-arm64
 com.ps.calleridfs,Caller ID Flipswitch,0.0.2,iphoneos-arm
 com.ps.camelapsedplus,CamElapsed+,1.0.1,iphoneos-arm64
 com.ps.cameragridflipswitch,Camera Grid Flipswitch,1.0.0,iphoneos-arm
@@ -117,7 +117,7 @@ com.ps.recordpause,RecordPause,2.0.7,iphoneos-arm64
 com.ps.reducemotionflipswitch,Reduce Motion Flipswitch,1.0.0,iphoneos-arm
 com.ps.reducetransparencyflipswitch,Reduce Transparency Flipswitch,1.0.0,iphoneos-arm
 com.ps.replaykitmax,ReplayKit Max,2.0.1,iphoneos-arm64
-com.ps.sfsymbols,SFSymbols,1.2.0,iphoneos-arm64
+com.ps.sfsymbols,SFSymbols,1.2.1,iphoneos-arm64
 com.ps.sfsymbolsassets,SFSymbols Assets,18.6,iphoneos-arm64
 com.ps.sixtyfps,60fps,1.0.0,iphoneos-arm
 com.ps.slicesflipswitch,Slices Flipswitch,0.0.1-1,iphoneos-arm
