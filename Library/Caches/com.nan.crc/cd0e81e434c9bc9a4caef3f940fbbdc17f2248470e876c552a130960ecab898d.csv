@@ -21,7 +21,7 @@ com.ps.batterypercentageenabler,Battery Percentage Enabler,1.0.0,iphoneos-arm
 com.ps.bigmoji,Bigmoji,1.0.0,iphoneos-arm
 com.ps.blobmojiefm,Blobmoji Unicode 17.0 (EFM),17.0.0,iphoneos-arm64
 com.ps.blockemall,BlockEmAll,1.0.0,iphoneos-arm
-com.ps.blurrybadges,BlurryBadges (iOS 13+),1.5.4,iphoneos-arm64
+com.ps.blurrybadges,BlurryBadges (iOS 13+),1.5.5,iphoneos-arm64
 com.ps.boldtextflipswitch,Bold Text Flipswitch,1.0.0,iphoneos-arm
 com.ps.cahighfps,CAHighFPS,1.5.0,iphoneos-arm64
 com.ps.calleridfs,Caller ID Flipswitch,0.0.2,iphoneos-arm
@@ -52,7 +52,7 @@ com.ps.emojifontpxefm,AppleColorEmoji Pixellated (EFM),17.0.0,iphoneos-arm64
 com.ps.emojilayout,EmojiLayout,1.2.1,iphoneos-arm
 com.ps.emojilibrary,EmojiLibrary,1.8.1,iphoneos-arm64
 com.ps.emojilocalization,EmojiLocalization,1.1.4,iphoneos-arm
-com.ps.emojiport10resources,EmojiPort Resources (iOS 10+),1.9.0,iphoneos-arm64
+com.ps.emojiport10resources,EmojiPort Resources (iOS 10+),1.10.0,iphoneos-arm64
 com.ps.emojiport10resources-assets16,EmojiPort Resources — iOS 16 Assets,1.9.0,iphoneos-arm64
 com.ps.emojiport10resources-assets17,EmojiPort Resources — iOS 17+ Assets,1.9.0,iphoneos-arm64
 com.ps.emojiport10resources-indexes,EmojiPort Resources (iOS 12+ Indexes),1.10.0,iphoneos-arm64
@@ -71,6 +71,7 @@ com.ps.flexibleflipswitch,FLEXible Flipswitch,0.0.2-5,iphoneos-arm
 com.ps.fluentuicolorefm,FluentUI Color Unicode 15.1 (EFM),15.1.1,iphoneos-arm64
 com.ps.fluentuiflatefm,FluentUI Flat Unicode 15.1 (EFM),15.1.1,iphoneos-arm64
 com.ps.forceinpicture,ForceInPicture,1.0,iphoneos-arm
+com.ps.frontmostapp,FrontMostApp,1.0.0,iphoneos-arm64
 com.ps.gboardall,GboardAll,1.0.3,iphoneos-arm64
 com.ps.githublegacyfix,GitHub Legacy Fix,1.0.2,iphoneos-arm64
 com.ps.githubweblegacycompat,GitHubWebLegacyCompat,2.5.0,iphoneos-arm64
@@ -125,7 +126,6 @@ com.ps.sixtyfps,60fps,1.0.0,iphoneos-arm
 com.ps.slicesflipswitch,Slices Flipswitch,0.0.1-1,iphoneos-arm
 com.ps.smarttapflipswitch,SmartTap Flipswitch,0.0.1-1,iphoneos-arm
 com.ps.smoothcursor,SmoothCursor,1.0.0,iphoneos-arm64
-com.ps.smoothcursorios13,SmoothCursor (iOS 13+),0.0.1,iphoneos-arm64
 com.ps.smoothkb,SmoothKB,1.0.3,iphoneos-arm64
 com.ps.smsgroupname,SMSGroupName,0.0.1-1,iphoneos-arm
 com.ps.ssgesturesios12fix,SSGestures iOS 12 Fix,0.0.1.1,iphoneos-arm
