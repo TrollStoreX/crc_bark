@@ -24,6 +24,7 @@ com.antonym.deck,Deck,1.3.0,iphoneos-arm64
 com.antonym.drift,Drift,1.2.0,iphoneos-arm64
 com.antonym.easyswipe,EasySwipe,1.0.2,iphoneos-arm64
 com.antonym.glint,Glint,1.7.0,iphoneos-arm64
+com.antonym.hushline,Hushline,1.0.0,iphoneos-arm64
 com.antonym.lineup,Lineup,1.1.0,iphoneos-arm64
 com.apextweaks.veloxreloaded,Velox Reloaded,1.2,iphoneos-arm
 com.apextweaks.veloxreloaded2,Velox Reloaded 2,2.1.1,iphoneos-arm
@@ -102,7 +103,7 @@ com.noisyflake.velvet2,Velvet 2,2.1.2,iphoneos-arm64
 com.pixelomer.oneko,Oneko,1.0.0,iphoneos-arm64
 com.pixelomer.tweakreviews-db,TweakReviewsDB,1.2,iphoneos-arm64
 com.pkgfiles.canvassync,CanvasSync,2.0.1,iphoneos-arm64
-com.ps.emozoom,EmoZoom,1.0.2,iphoneos-arm64
+com.ps.emozoom,EmoZoom,1.0.3,iphoneos-arm64
 com.ps.returnytmdislikes,Return YouTube Music Dislike,1.2.3,iphoneos-arm64
 com.ps.yougroupsettings,YouGroupSettings,1.0.9,iphoneos-arm64
 com.qiop1379.swipeextenderx,SwipeExtenderX,1.6.1~2,iphoneos-arm64
