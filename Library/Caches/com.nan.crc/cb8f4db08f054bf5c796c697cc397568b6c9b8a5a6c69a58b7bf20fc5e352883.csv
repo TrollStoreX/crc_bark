@@ -49,13 +49,11 @@ com.Purifyads,Purifyads,1.0,iphoneos-arm64e
 com.qwq.wcautoclaimhb,微信自动领取私聊红�,1.0,iphoneos-arm64e
 com.RestoreFont,字体一键替换,1.0,iphoneos-arm64e
 com.squidforce.snapper3.plugins,Plugins For Snapper3,1.2,iphoneos-arm64e
-com.starry6.lunanoad,汽水音乐NoAds,1.1,iphoneos-arm64e
 com.susu.snapper3.picta,Picta,1.0,iphoneos-arm64
 com.tencent.themebox,主题盒子,3.0.8,iphoneos-arm64e
 com.thermal.hook,IOSThermal,1.0,iphoneos-arm64e
 com.wechat-push-msg-page,微信消息直达,0.0.5,iphoneos-arm64e
 com.wkk.-1,清理deb后缀(自用),1.0,iphoneos-arm64e
-com.wkk.12306hook,铁路12306NoAds,1.0,iphoneos-arm64e
 com.wkk.aaaaaaa9386373,接定制插件,1.1-0,iphoneos-arm64
 com.wkk.aaaaaaaaaa,AAAAAA插件配置说明（必看）,1.0-1,iphoneos-arm64e
 com.wkk.aaaaaaaaaa0000,免费了之前的几个插件,1.0-1,iphoneos-arm64
@@ -74,27 +72,19 @@ com.wkk.AppIndex,AppIndex,1.0,iphoneos-arm64e
 com.wkk.apppad,AppPad,1.1.3,iphoneos-arm64e
 com.wkk.AppStore,App Store美化,1.0-2,iphoneos-arm64e
 com.wkk.apthook,加速App拖拽,1.0-1,iphoneos-arm64e
-com.wkk.aqyhook,爱奇艺NoAds,1.0,iphoneos-arm64e
 com.wkk.arizona,Arizona,0.9.2,iphoneos-arm64e
 com.wkk.artworkspinner,ArtworkSpinner,1.6,iphoneos-arm64e
 com.wkk.atria,Atria,1.4.1-6,iphoneos-arm64e
 com.wkk.autoscroll,AutoScroll,1.0,iphoneos-arm64e
 com.wkk.axon,Axon,1.5.5,iphoneos-arm64e
 com.wkk.badgebreathing,Badge,0.0.1,iphoneos-arm64e
-com.wkk.baiduwangpanhook,百度网盘NoAds,1.1-2,iphoneos-arm64e
-com.wkk.bbshook,宝宝树孕育NoAds,1.0-1,iphoneos-arm64e
-com.wkk.bddthook,百度地图NoAds,1.0-1,iphoneos-arm64e
-com.wkk.bdhook,波点音乐NoAds,1.0,iphoneos-arm64e
-com.wkk.bdwkhook,百度文库NoAds,1.0-1,iphoneos-arm64e
 com.wkk.betterccbrightness,BetterCCBrightness,1.0.2,iphoneos-arm64e
 com.wkk.betteruiswitchs,JB按钮,1.1,iphoneos-arm64e
 com.wkk.bhmh,拨号键盘美化,1.0-1,iphoneos-arm64e
-com.wkk.blblhook,哔哩哔哩NoAds,1.0-8,iphoneos-arm64e
 com.wkk.blurryalerts,BlurryAlerts,1.2.4,iphoneos-arm64e
 com.wkk.boardswipe,BoardSwipe,1.0.0,iphoneos-arm64e
 com.wkk.bookmarkicons,BookmarkIcons,1.0-1,iphoneos-arm64e
 com.wkk.BubbleBox,BubbleBox,1.0-9,iphoneos-arm64e
-com.wkk.cadhook,CAD看图王NoAds,1.0-4,iphoneos-arm64e
 com.wkk.camerapreview,HideCameraPreview,1.0,iphoneos-arm64e
 com.wkk.canna,Canna,1.0-1,iphoneos-arm64e
 com.wkk.car,Car解压终端(自用),1.0,iphoneos-arm64e
@@ -131,25 +121,17 @@ com.wkk.customcallbg,CustomCallBg,0.0.6,iphoneos-arm64e
 com.wkk.customccbg,CustomCCBg,0.0.3,iphoneos-arm64e
 com.wkk.custom-notification-sound,CustomWeChatNotificationSound,1.0.0,iphoneos-arm64e
 com.wkk.cxdebdylib,一键查询已安装插件,1.0,iphoneos-arm64e
-com.wkk.danhuaxiaoshuohook,蛋花小说NoAds,1.0-1,iphoneos-arm64e
 com.wkk.dawn,Dawn,1.1,iphoneos-arm64e
-com.wkk.dbhook,豆瓣NoAds,1.0-1,iphoneos-arm64e
-com.wkk.dbzshook,倒班助手NoAds,1.0-1,iphoneos-arm64e
-com.wkk.ddcxhook,嘀嗒出行NoAds,1.0-1,iphoneos-arm64e
 com.wkk.debbatch,一键解压/打包deb(自用),1.2,iphoneos-arm64e
 com.wkk.depths,Depths,1.4.1,iphoneos-arm64e
 com.wkk.Desa,Desa,1.0-1,iphoneos-arm64e
 com.wkk.designer,Designer,1.4.7,iphoneos-arm64e
-com.wkk.didihook,滴滴出行NoAds,1.1-9,iphoneos-arm64e
 com.wkk.ding,Ding,1.1.0,iphoneos-arm64e
 com.wkk.disablebottombarlrswipe,DisableBottomBarLRSwipe,1.1-2,iphoneos-arm64e
-com.wkk.dkkjhook,动卡空间NoAds,1.0,iphoneos-arm64e
-com.wkk.dmhook,大麦NoAds,1.0,iphoneos-arm64e
 com.wkk.dndmyrecording,DNDMyRecording,1.3,iphoneos-arm64e
 com.wkk.doodle,Doodle,1.2,iphoneos-arm64e
 com.wkk.doubletapflipcamera,DoubleTapFlipCamera,1.1,iphoneos-arm64e
 com.wkk.doutu,斗图助手,3.1-8,iphoneos-arm64e
-com.wkk.douyutvhook,斗鱼NoAds,1.0,iphoneos-arm64e
 com.wkk.down,小太阳🌼,1.0-2,iphoneos-arm64e
 com.wkk.dualclock2,DualClock2,2.0.3,iphoneos-arm64e
 com.wkk.dualswipeshot,双指下滑截图,1.0-1,iphoneos-arm64e
@@ -159,7 +141,6 @@ com.wkk.dylibbatch,一键提取dylib(自用),1.0,iphoneos-arm64e
 com.wkk.dynamicislandanimation,灵动岛跳舞动画PLUS,1.1.8,iphoneos-arm64e
 com.wkk.dynamicislandsucai,灵动岛跳舞动画素材,1.0-1,iphoneos-arm64e
 com.wkk.dynamicnotland,DynamicNotLand,1.2.5,iphoneos-arm64e
-com.wkk.dzdphook,大众点评NoAds,1.1,iphoneos-arm64e
 com.wkk.editpre,隐藏插件,0.0.1,iphoneos-arm64e
 com.wkk.eneko,Eneko,1.4-5,iphoneos-arm64e
 com.wkk.ersatz,Ersatz,1.0,iphoneos-arm64e
@@ -167,10 +148,7 @@ com.wkk.everest,Everest,1.0.1,iphoneos-arm64e
 com.wkk.ExplosiveIcons,ExplosiveIcons,1.1.1,iphoneos-arm64e
 com.wkk.extractdylib,提取dylib（终端）,1.0-1,iphoneos-arm64e
 com.wkk.fakesignalbar,Fakesignalbar,1.0-1,iphoneos-arm64e
-com.wkk.fanqiehook,番茄小说NoAds,1.0,iphoneos-arm64e
 com.wkk.fastlock,FastLock,1.0.1,iphoneos-arm64e
-com.wkk.fbhook,粉笔NoAds,1.0-1,iphoneos-arm64e
-com.wkk.feizhuhook,飞猪旅行NoAds,1.0-5,iphoneos-arm64e
 com.wkk.filzacarplugins,FilzaCarPlugin,1.0.0,iphoneos-arm64e
 com.wkk.filzacrack,Filza Crack,1.1-9,iphoneos-arm64e
 com.wkk.filzadirprobe,FilzaDirProbe,1.7.3,iphoneos-arm64e
@@ -184,11 +162,6 @@ com.wkk.floatingviewhelper,FloatingView-Helper,0.0.1-3,iphoneos-arm64e
 com.wkk.folder4,Folder4x4,1.3-0,iphoneos-arm64e
 com.wkk.ftpz,FT Tool（配置文件）,1.0,iphoneos-arm64e
 com.wkk.fuckicon,HideIconName,1.0-1,iphoneos-arm64e
-com.wkk.fuckltads,中国联通NoAds,1.0,iphoneos-arm64e
-com.wkk.fuckydads,中国移动NoAds,1.0,iphoneos-arm64e
-com.wkk.fucmkrxkfads,瑞幸咖啡NoAds,1.4-1,iphoneos-arm64e
-com.wkk.gaodehook,高德地图NoAds,1.1-3,iphoneos-arm64e
-com.wkk.gdhook,咕咚NoAds,1.0-1,iphoneos-arm64e
 com.wkk.gif,灵动岛GIF背景,1.0,iphoneos-arm64
 com.wkk.griddys,Griddy,1.0.5,iphoneos-arm64e
 com.wkk.guru,GuruFont,0.0.1-38+debug,iphoneos-arm64e
@@ -197,18 +170,14 @@ com.wkk.helloappdata,Hello AppData 下滑,1.3.6-9-1+debug,iphoneos-arm64e
 com.wkk.HideEdit,HideEdit,1.0,iphoneos-arm64e
 com.wkk.hideiconbadge,HideIconBadge,1.0,iphoneos-arm64e
 com.wkk.hideserialnumber,HideSerialNumber,1.0-4,iphoneos-arm64e
-com.wkk.hlhook,航旅纵横NoAds,1.0-4,iphoneos-arm64e
 com.wkk.homehiders,隐藏底部小白条,1.1,iphoneos-arm64e
 com.wkk.horizontalsliders,HorizontalSliders,0.0.1,iphoneos-arm64e
 com.wkk.hotaiqingli,后台一键清理,0.0.2,iphoneos-arm64e
-com.wkk.hphook,虎扑NoAds,1.0-1,iphoneos-arm64e
 com.wkk.huadong,Globaltouchvibration,1.0-1,iphoneos-arm64e
-com.wkk.huyahook,虎牙直播NoAds,1.0,iphoneos-arm64e
 com.wkk.icleanerpro,iCleaner Pro,7.10.0,iphoneos-arm64e
 com.wkk.iconshadow,Hello Shadow,1.1,iphoneos-arm64e
 com.wkk.iconx,Hideiconx,1.2,iphoneos-arm64e
 com.wkk.iconxxxxxxsf9988,长按锁屏键假录屏,1.0-1,iphoneos-arm64e
-com.wkk.imaotai,i茅台屏蔽越狱检测,0.0.2,iphoneos-arm64e
 com.wkk.immortalizer,Immortalizer,2.0.1,iphoneos-arm64e
 com.wkk.infuseplus,Infuse Plus,2.5,iphoneos-arm64e
 com.wkk.injectipa,injectipa,1.5-7,iphoneos-arm64e
@@ -218,7 +187,6 @@ com.wkk.installedpackages,Sileo插件管理器,1.0-1,iphoneos-arm64e
 com.wkk.insulation,insulation,0.1.31,iphoneos-arm64e
 com.wkk.ios26kbhook,仿IOS26键盘圆角,1.0-2,iphoneos-arm64e
 com.wkk.iwanttranslucent,3Dtouch透明,0.0.1,iphoneos-arm64e
-com.wkk.jdhook,煎蛋NoAds,1.0,iphoneos-arm64e
 com.wkk.jjjddzz111,接定制插件/app/小众功能/强迫症功能等,1.0-4,iphoneos-arm64
 com.wkk.jumpselect,JumpSelect,1.0.0,iphoneos-arm64e
 com.wkk.kaiguan,滑雪板开关集合,1.0-1,iphoneos-arm64e
@@ -226,21 +194,16 @@ com.wkk.kayoko,Kayoko,3.0,iphoneos-arm64e
 com.wkk.kb2hook,系统键盘圆角2,1.0-1,iphoneos-arm64e
 com.wkk.kbhook,系统键盘圆角,1.0-1,iphoneos-arm64e
 com.wkk.kbstyle,KBStyle,1.0,iphoneos-arm64e
-com.wkk.kdjzhook,口袋记账NoAds,1.0-1,iphoneos-arm64e
 com.wkk.keyboardcatx,键盘小猫,1.0-5,iphoneos-arm64e
 com.wkk.Keyboardplus,键盘增强（TrollFools注入）,1.1-7,iphoneos-arm64e
 com.wkk.keyboardx,KeyboardX,1.2-2end,iphoneos-arm64e
 com.wkk.keyroundxxxx,微信/原生键盘调整,1.1-3,iphoneos-arm64
-com.wkk.kghook,酷狗音乐20（养老自用）,1.0,iphoneos-arm64e
 com.wkk.kkgg,APP打开就关闭（TrollFools注入）,1.0-1,iphoneos-arm64e
 com.wkk.ktck11188,插件归类,1.0-1,iphoneos-arm64
-com.wkk.kuanhook,酷安NoAds,1.0,iphoneos-arm64e
-com.wkk.kugouhook,酷狗音乐Streamline,1.4-6,iphoneos-arm64e
 com.wkk.kuku,KuKu Reborn,1.5,iphoneos-arm64e
 com.wkk.kunicondance,KunIconDance,1.0-1,iphoneos-arm64e
 com.wkk.latchkey,Latchkey,2.3.3,iphoneos-arm64e
 com.wkk.lazycursor,LazyCursor,1.0.3,iphoneos-arm64e
-com.wkk.lcchook,驴充充NoAds,1.0-1,iphoneos-arm64e
 com.wkk.lecard,Applecard,0.1,iphoneos-arm64e
 com.wkk.leftpan,左滑返回,2.0-1,iphoneos-arm64e
 com.wkk.lightsout,LightsOut,1.2,iphoneos-arm64e
@@ -249,24 +212,12 @@ com.wkk.lockeddnd,Locked DND,1.0,iphoneos-arm64e
 com.wkk.lockmusic,HideLockMusic,1.0,iphoneos-arm64e
 com.wkk.lookinloader,LookinLoader,1.2.8-2,iphoneos-arm64e
 com.wkk.looky,Looky,1.2,iphoneos-arm64e
-com.wkk.lrtshook,懒人听书NoAds,1.0-1,iphoneos-arm64e
 com.wkk.lstimeseconds16,LSTimeSeconds,1.0-1,iphoneos-arm64e
-com.wkk.lstyhook,雷速体育NoAds,1.0-1,iphoneos-arm64e
 com.wkk.lynxtwo,Lynx 2,2.5.4,iphoneos-arm64e
 com.wkk.magicsms,MagicSMS,0.0.1-9,iphoneos-arm64e
 com.wkk.manager,RootHide Manager,1.3.6,iphoneos-arm64e
-com.wkk.mddhook,埋堆堆NoAds,1.0-1,iphoneos-arm64e
 com.wkk.mediaserverdhook,MediaServerdHook,0.0.1-2+debug,iphoneos-arm64e
-com.wkk.megahook,MEGANoAds,1.0,iphoneos-arm64e
-com.wkk.megahook2,MEGANoAds,1.0,iphoneos-arm64e
 com.wkk.memorycontrol,MemoryControlX,1.3,iphoneos-arm64e
-com.wkk.mghook,芒果TVNoAds,1.0,iphoneos-arm64e
-com.wkk.mlxxhook,美丽修行NoAds,1.0-1,iphoneos-arm64e
-com.wkk.mtwmhook,美团外卖NoAds,1.1,iphoneos-arm64e
-com.wkk.mtxxhook,美图秀秀NoAds,1.0-1,iphoneos-arm64e
-com.wkk.myhook,猫眼NoAds,1.0-1,iphoneos-arm64e
-com.wkk.myshook,米游社NoAds,1.0-1,iphoneos-arm64e
-com.wkk.myxjhook,美颜相机NoAds,1.0-1,iphoneos-arm64e
 com.wkk.native-island,native-island-notifier,1.0.3,iphoneos-arm64e
 com.wkk.networkmanager,NetworkManagerReborn,1.4.3,iphoneos-arm64e
 com.wkk.newterm3,NewTerm 3,1.0-2,iphoneos-arm64e
@@ -283,31 +234,23 @@ com.wkk.onesettings,OneSettings,2.2,iphoneos-arm64e
 com.wkk.onestepx,OneStepX,1.2-3,iphoneos-arm64e
 com.wkk.pancake,PanCake,2.3,iphoneos-arm64e
 com.wkk.passtext,PassText,1.0.1,iphoneos-arm64e
-com.wkk.pddhook,拼多多NoShare,1.0-1,iphoneos-arm64e
 com.wkk.perfectxtime,PerfectXTime,1.1-3,iphoneos-arm64e
 com.wkk.photohook,相册优化,1.0-6,iphoneos-arm64e
 com.wkk.photox,PhotoX,1.0-2,iphoneos-arm64e
 com.wkk.picturemodule,PictureModule,1.2,iphoneos-arm64e
 com.wkk.pip2hook,隐藏画中画挂起背景2,1.0-1,iphoneos-arm64e
 com.wkk.piphook,隐藏画中画挂起背景,1.0-1,iphoneos-arm64e
-com.wkk.pkpkhook,PikPakNoAds,1.0,iphoneos-arm64e
 com.wkk.pkq,皮卡丘注销动画,1.0-1,iphoneos-arm64e
 com.wkk.pmp,PMP,2.0,iphoneos-arm64e
 com.wkk.pogrs,AirPods PodsGrant,0.5.3,iphoneos-arm64e
 com.wkk.popoutbuttons,PopOutButtons,1.0.2,iphoneos-arm64e
-com.wkk.ppxwhook,澎湃新闻NoAds,1.0-1,iphoneos-arm64e
 com.wkk.primalfolder2,PrimalFolder2,0.1.2,iphoneos-arm64e
 com.wkk.proxysc,去App录屏检测（下载后TrollFools注入）,1.0,iphoneos-arm64e
 com.wkk.qcglhook,去除原生键盘候选词高亮背景,1.0-1,iphoneos-arm64e
-com.wkk.qichezhijiahook,汽车之家NoAds,1.0,iphoneos-arm64e
-com.wkk.qiehook,企鹅体育NoAds,1.0-1,iphoneos-arm64e
 com.wkk.qipao,红包气泡制作终端(自用),4.0,iphoneos-arm64
-com.wkk.qmxshook,七猫小说,1.0,iphoneos-arm64e
 com.wkk.qqantirecall,QQ防撤回,1.6,iphoneos-arm64e
 com.wkk.qqmusicdesktoplyrics,DesktopLyrics,0.3.9~b1,iphoneos-arm64e
-com.wkk.qqmusichook,QQ音乐NoAds,1.0,iphoneos-arm64e
 com.wkk.qqnotiavatar,QQ通知头像,1.2-2,iphoneos-arm64e
-com.wkk.qsyyhook,汽水音乐NoBottombar,1.0,iphoneos-arm64e
 com.wkk.quickprefs,QuickPrefs,1.3.3-1,iphoneos-arm64e
 com.wkk.ravitation,Gravitation,1.0-1,iphoneos-arm64e
 com.wkk.reachplayer,ReachPlayer音乐专辑,5.0.0,iphoneos-arm64e
@@ -328,7 +271,6 @@ com.wkk.settingsrevamp,SettingsRevamp,2.1.1,iphoneos-arm64e
 com.wkk.settingswidgets,SettingsWidgets,1.2.2,iphoneos-arm64e
 com.wkk.showmytouches,ShowMyTouches,1.2.1,iphoneos-arm64e
 com.wkk.shuffle,Shuffle,1.6.2,iphoneos-arm64e
-com.wkk.shunfhook,顺丰速运NoAds,1.0-1,iphoneos-arm64e
 com.wkk.sileodebbackupx,deb 保存器,1.0-1,iphoneos-arm64e
 com.wkk.sileofaststart,Sileo Fast Start,1.0-2,iphoneos-arm64e
 com.wkk.sileomh,Sileo美化,1.0-1,iphoneos-arm64e
@@ -351,8 +293,6 @@ com.wkk.sthenobai,Stheno白色奥利奥,1.0-1,iphoneos-arm64e
 com.wkk.sthenohei,Stheno黑色奥利奥,1.0-1,iphoneos-arm64e
 com.wkk.storeswitcher2,StoreSwitcher2,1.0.7,iphoneos-arm64e
 com.wkk.storeswitcher.appstore,StoreSwitcher,1.0.6,iphoneos-arm64e
-com.wkk.stormsniffercrack,StormSniffer Crack(Rootless),1.1-4,iphoneos-arm64e
-com.wkk.stormsnifferhook,StormSnifferHook,1.0-1,iphoneos-arm64e
 com.wkk.swipeextenderx,SwipeExtenderX,1.6.2,iphoneos-arm64e
 com.wkk.systembox,SystemX,1.5-8end,iphoneos-arm64e
 com.wkk.Systemxxxxx,系统增强SystemX,1.2-2,iphoneos-arm64
@@ -360,21 +300,15 @@ com.wkk.tapticboard,TapticBoard,1.2,iphoneos-arm64e
 com.wkk.tbhook,sileo悬浮底栏,1.0-1,iphoneos-arm64e
 com.wkk.teleport,Teleport,1.1,iphoneos-arm64e
 com.wkk.tg,TGExtra,1.7.1,iphoneos-arm64e
-com.wkk.tiebahook,百度贴吧NoAds,1.0-5,iphoneos-arm64e
 com.wkk.tie-gesture,TieGesture,1.0.0,iphoneos-arm64e
 com.wkk.tinge,Tinge,1.2.2,iphoneos-arm64e
 com.wkk.tinticonlabel,TintIconLabel,1.0.5,iphoneos-arm64e
-com.wkk.tpphook,淘票票NoAds,1.1-2,iphoneos-arm64e
 com.wkk.trollcmtweak,TrollCM,1.1.4,iphoneos-arm64e
 com.wkk.trollopenjb,TrollOpen,1.3.7,iphoneos-arm64e
 com.wkk.trollpad,TrollPad,1.3,iphoneos-arm64e
 com.wkk.tvlock,TVLock,1.2.3,iphoneos-arm64e
 com.wkk.tweaksettings,TweakSettings,1.1-1,iphoneos-arm64e
 com.wkk.tweaktool,一键备份和恢复工具,2.0.0-beta,iphoneos-arm64e
-com.wkk.txdthook,腾讯地图NoAds,1.0-1,iphoneos-arm64e
-com.wkk.txsphook,腾讯视频NoAds,1.2-1,iphoneos-arm64e
-com.wkk.txtyhook,腾讯体育NoAds,1.0-1,iphoneos-arm64e
-com.wkk.tzgjhook,腾讯手机管家NoAds,1.0-1,iphoneos-arm64e
 com.wkk.uitchook,Beautifulwindow,1.0-2,iphoneos-arm64e
 com.wkk.unseen,Unseen,0.0.1,iphoneos-arm64e
 com.wkk.upsidedowned,Upsidedowned,1.1-4,iphoneos-arm64e
@@ -395,14 +329,10 @@ com.wkk.WCSafeMode,WCSafeMode,1.0-1,iphoneos-arm64e
 com.wkk.wctimelinereplacefind,WCTimeLineReplaceFind,1.1-2,iphoneos-arm64e
 com.wkk.wcvoice,WCVoice,1.0.3-2,iphoneos-arm64e
 com.wkk.wcyyhook,禁用语音转述,1.0-1,iphoneos-arm64e
-com.wkk.wdhook,微店NoAds,1.0-5,iphoneos-arm64e
 com.wkk.WeChatbeautifully,WeChat自用气泡,1.0,iphoneos-arm64e
 com.wkk.wechat-pop-vc,WeChatPopVC,0.0.5-end,iphoneos-arm64e
 com.wkk.wechatuiswitchloader,WeChatUISwitchLoader,1.1-5,iphoneos-arm64e
-com.wkk.wechatx,WeChatX,2.7-2,iphoneos-arm64e
-com.wkk.weibohook,微博NoAds,1.2-1,iphoneos-arm64e
-com.wkk.weiyunhook,腾讯微云NoAds,1.0-1,iphoneos-arm64e
-com.wkk.wfhook,威锋NoAds,1.0,iphoneos-arm64e
+com.wkk.wechatx,WeChatX,2.7-5,iphoneos-arm64e
 com.wkk.whereplays,WherePlay,0.0.2,iphoneos-arm64e
 com.wkk.wicellswitcher,WiCellSwitcher,1.2,iphoneos-arm64e
 com.wkk.wtvrbglauncher,语音转文字免跳转,1.2,iphoneos-arm64e
@@ -414,47 +344,23 @@ com.wkk.wxkeyhook4,微信输入法圆角,1.0-1,iphoneos-arm64e
 com.wkk.wxlogohook,隐藏微信输入法logo,1.0-1,iphoneos-arm64e
 com.wkk.wxqzgz,微信公众号强制关注,0.0.1,iphoneos-arm64e
 com.wkk.wxurlexpand,微信URL扩展,0.2-0,iphoneos-arm64e
-com.wkk.wyxwhook,网易新闻NoAds,1.0-2,iphoneos-arm64e
-com.wkk.wyyad2hook,网易云Music免费听,1.0-1,iphoneos-arm64e
-com.wkk.wyyadhook,网易云Music免费听,1.0-4,iphoneos-arm64e
-com.wkk.wyyhook,网易云音乐NoAds,1.0,iphoneos-arm64e
-com.wkk.wyyhook2,网易云音乐NoAds定制款,1.0-3,iphoneos-arm64e
-com.wkk.wyyxhook,网易邮箱NoAds,1.0,iphoneos-arm64e
-com.wkk.xcfhook,下厨房NoAds,1.0-1,iphoneos-arm64e
-com.wkk.xchshhook,小蚕惠生活NoAds,1.1,iphoneos-arm64e
-com.wkk.xclxhook,携程旅行NoAds,1.0-3,iphoneos-arm64e
 com.wkk.xgj,小工具集.IPA（TrollStore安装）,1.0-1,iphoneos-arm64e
 com.wkk.xhshook,小红薯,1.2.0,iphoneos-arm64e
-com.wkk.xianyuhook,闲鱼NoAds,1.1,iphoneos-arm64e
 com.wkk.xjcdhook,小桔充电hook,1.0-1,iphoneos-arm64e
-com.wkk.xlhook,迅雷NoAds,1.0-2,iphoneos-arm64e
 com.wkk.xly,录屏写轮眼,1.0-1,iphoneos-arm64e
-com.wkk.xueqhook,雪球NoAds,1.0-1,iphoneos-arm64e
 com.wkk.xxautoskip,模拟点击去开屏广告（下载后TrollFools注入）,1.0.4,iphoneos-arm64e
 com.wkk.xxgif,蜡笔小新GIF,1.0,iphoneos-arm64e
 com.wkk.xxicons,蜡笔小新图标,1.0,iphoneos-arm64e
 com.wkk.xxmusic,精选提醒声百款,1.0,iphoneos-arm64e
-com.wkk.xyjlbhook,心悦俱乐部NoAdas,1.0,iphoneos-arm64e
 com.wkk.ycjpyydq,隐藏键盘语音地球,0.0.1,iphoneos-arm64e
-com.wkk.ydyphook,移动云盘NoAds,1.0-2,iphoneos-arm64e
-com.wkk.ykhook,优酷NoAds,1.0-2,iphoneos-arm64e
-com.wkk.ykxchook,一刻相册NoAds,1.0-4,iphoneos-arm64e
 com.wkk.yskbhook,原生键盘放大,1.0-1,iphoneos-arm64e
-com.wkk.ysxwhook,央视新闻NoAds,1.0,iphoneos-arm64e
-com.wkk.ysyhook,萤石云视频NoAds,1.0-1,iphoneos-arm64e
 com.wkk.zaire,Zaire,0.9.0,iphoneos-arm64e
-com.wkk.zdmhook,什么值得买NoAds,1.0,iphoneos-arm64e
 com.wkk.zeppelinreborn,Zeppelin Reborn,1.4.2,iphoneos-arm64e
 com.wkk.zetsu,Zetsu,1.5,iphoneos-arm64e
-com.wkk.zgdxhook,中国电信NoAds,1.0,iphoneos-arm64e
-com.wkk.zggdhook,中国广电NoAds,1.0-1,iphoneos-arm64e
 com.wkk.zhezhao,多款App🐻罩,1.0-2,iphoneos-arm64e
-com.wkk.zhihuhook,知乎NoAds,1.0,iphoneos-arm64e
 com.wkk.zhuanjixuanzhuan,灵动岛音乐专辑旋转,1.0-1,iphoneos-arm64e
 com.wkk.zmzhook,隐藏文图标文字阴影,1.0-1,iphoneos-arm64e
 com.wkk.zone,Zone,2.0.0,iphoneos-arm64e
-com.wkk.zslmhook,掌上英雄联盟NoAds,1.0,iphoneos-arm64e
-com.wkk.zzhook,转转NoAds,1.0,iphoneos-arm64e
 com.zqbb.savephotos,Hello Snapper,1.1,iphoneos-arm64e
 com.zqbb.Snapper3,Snapper3扩展,1.0-1,iphoneos-arm64e
 con.wkk.april,April,3.1,iphoneos-arm64e
